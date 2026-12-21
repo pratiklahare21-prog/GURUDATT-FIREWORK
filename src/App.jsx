@@ -1,0 +1,26 @@
+import Navbar from './components/Navbar'
+import Hero from './components/Hero'
+import About from './components/About'
+import Festival from './components/Festival'
+import Safety from './components/Safety'
+import Contact from './components/Contact'
+import Footer from './components/Footer'
+
+export default function App() {
+  return (
+    <>
+      <a href="#about" className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-[60] focus:rounded-lg focus:bg-gold focus:px-4 focus:py-2 focus:text-plum">
+        Skip to content
+      </a>
+      <Navbar />
+      <main>
+        <Hero />
+        <About />
+        <Festival />
+        <Safety />
+        <Contact />
+      </main>
+      <Footer />
+    </>
+  )
+}

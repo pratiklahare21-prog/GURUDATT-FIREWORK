@@ -1,0 +1,57 @@
+/**
+ * CENTRAL BUSINESS CONFIGURATION
+ * ------------------------------------------------------------
+ * Every business detail on the website comes from this file.
+ * Edit here and the whole site (navbar, hero, contact, footer,
+ * links) updates automatically.
+ */
+import logo from '../assets/logo.webp'
+
+export const business = {
+  name: 'Gurudatt Fireworks',
+  brandFirst: 'GURU',
+  brandSecond: 'DATT',
+  descriptor: 'FIREWORKS',
+  logo,
+
+  /**
+   * HERO BACKGROUND VIDEO
+   * Put your video file in the /public folder as hero.mp4 (keep it short, under ~8 MB,
+   * landscape or square, no sound needed). If the file is missing, the site falls back
+   * to the animated fireworks sky automatically. Optional: add hero-poster.jpg.
+   */
+  heroVideo: './hero.mp4',
+  heroPoster: './hero-poster.jpg',
+
+  // Used for every WhatsApp link (India = 91)
+  countryCode: '91',
+  whatsappMessage: 'Hello Gurudatt Fireworks, I would like to know more.',
+
+  /**
+   * People to contact. Each number opens WhatsApp when tapped.
+   * A contact with an empty `phone` is hidden automatically,
+   * so add Siddhesh's number below and he will appear.
+   * Use digits only, WITHOUT +91 (a mobile number has 10 digits).
+   */
+  contacts: [
+    { name: 'Sunny Bhadange', role: 'Owner', phone: '838085936' },
+    { name: 'Siddhesh Dhatrak', role: '', phone: '' },
+  ],
+
+  instagram: {
+    handle: 'gurudatt_wholesale_fataka',
+    url: 'https://www.instagram.com/gurudatt_wholesale_fataka',
+  },
+
+  map: {
+    url: 'https://maps.app.goo.gl/PjEQ1Euf5ehHc9R57?g_st=aw',
+  },
+
+  seo: {
+    title: 'Gurudatt Fireworks | Light Up Your Celebrations Safely',
+    description:
+      'Gurudatt Fireworks brings colour and sparkle to festivals, weddings and family celebrations. Chat on WhatsApp, follow us on Instagram or find us on Google Maps.',
+  },
+
+  copyrightYear: new Date().getFullYear(),
+}
