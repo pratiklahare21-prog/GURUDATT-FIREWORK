@@ -36,7 +36,7 @@ export default function Contact() {
     <section id="contact" className="relative bg-night py-20 sm:py-28">
       <div className="pointer-events-none absolute left-1/2 top-0 h-px w-2/3 -translate-x-1/2 bg-gradient-to-r from-transparent via-gold/50 to-transparent" />
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
-        <SectionHeading eyebrow="Contact & Social" title="Let’s light up your celebration" intro="Tap a card below. WhatsApp chats, Instagram and Google Maps all open directly." />
+        <SectionHeading eyebrow="Contact & Social" title="Talk with us" intro="Message us on WhatsApp, find us on Instagram, or open our Maps link." />
 
         <div className="mx-auto grid max-w-5xl gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {contacts.map((c, i) => (

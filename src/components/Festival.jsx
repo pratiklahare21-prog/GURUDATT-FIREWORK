@@ -4,10 +4,10 @@ import { DiyaScene, HeartScene, LanternScene, SparklerScene } from './Illustrati
 import VideoHighlights from './VideoHighlights'
 
 const moments = [
-  { Scene: DiyaScene, title: 'Festival Nights', text: 'Rows of glowing diyas, the sound of laughter, and a sky that lights up with the whole neighbourhood looking up.' },
-  { Scene: HeartScene, title: 'Weddings & Joy', text: 'A grand celebration deserves a grand moment, shared with the people who matter most.' },
-  { Scene: LanternScene, title: 'Family Evenings', text: 'Lanterns, sweets and stories. The simplest gatherings often become the brightest memories.' },
-  { Scene: SparklerScene, title: 'Little Sparkles', text: 'The glow of a sparkler in the hands of a grown-up holding it with care. That is where festive magic starts.' },
+  { Scene: DiyaScene, title: 'Festival Nights', text: 'Diyas, good company and a little time to look up together.' },
+  { Scene: HeartScene, title: 'Weddings & Joy', text: 'A moment to share with the people who came to celebrate with you.' },
+  { Scene: LanternScene, title: 'Family Evenings', text: 'Time together, a few stories and a festive evening at home.' },
+  { Scene: SparklerScene, title: 'Little Sparkles', text: 'If children are watching, have an adult handle sparklers and keep everyone back.' },
 ]
 
 export default function Festival() {
@@ -18,9 +18,9 @@ export default function Festival() {
       <div className="relative mx-auto max-w-7xl px-5 sm:px-8">
         <SectionHeading
           light
-          eyebrow="The Festival Experience"
-          title="Moments worth lighting up"
-          intro="Celebrations are about people, light and memories. Here is the feeling we love to be part of."
+          eyebrow="Celebrations"
+          title="Make time to celebrate"
+          intro="Every celebration looks different. Here are a few moments people share."
         />
 
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">

@@ -37,11 +37,10 @@ export default function About() {
           <SectionHeading center={false} eyebrow="About Us" title={<>Where every celebration <span className="text-gold-gradient">begins to glow</span></>} />
           <Reveal delay={100}>
             <p className="text-base leading-relaxed text-mist/80 sm:text-lg">
-              We’re {business.name}. Our favourite part of any festival is the moment everyone stops, looks up, and smiles together.
-              That feeling is what we love to be part of.
+              We're {business.name}. We love the moment everyone looks up and shares the same smile.
             </p>
             <p className="mt-4 text-base leading-relaxed text-mist/80 sm:text-lg">
-              Not sure where to start? Just message us on WhatsApp. We’re happy to talk it through, and we’ll always put safety first.
+              Have a question? Message us on WhatsApp. We'll talk it through with you and keep safety in mind.
             </p>
           </Reveal>
 

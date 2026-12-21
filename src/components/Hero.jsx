@@ -81,7 +81,7 @@ export default function Hero() {
         </div>
 
         <p className="anim-rise mt-8 text-[11px] font-semibold uppercase tracking-[0.22em] text-gold sm:text-sm sm:tracking-[0.4em]" style={{ animationDelay: '0.3s' }}>
-          Festival nights · Family moments
+          Festival nights. Family moments.
         </p>
 
         <h1 className="anim-rise mt-3 font-display font-bold leading-[0.95]" style={{ animationDelay: '0.45s' }}>
@@ -93,7 +93,7 @@ export default function Hero() {
         </h1>
 
         <p className="anim-rise mt-7 max-w-xl text-balance text-base leading-relaxed text-mist/85 sm:text-lg" style={{ animationDelay: '0.6s' }}>
-          Every celebration has a story. Come and tell us yours, and let’s make the night sky part of it.
+          Tell us what you're celebrating. We'll talk with you about making it a special evening.
         </p>
 
         <div className="anim-rise mt-9 flex w-full flex-col items-stretch gap-3 sm:w-auto sm:flex-row" style={{ animationDelay: '0.75s' }}>
