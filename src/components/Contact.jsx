@@ -31,12 +31,31 @@ function Card({ href, icon, title, subtitle, cta, accent, delay, label }) {
 
 export default function Contact() {
   const contacts = activeContacts()
+  const businessDetails = [
+    business.town && { label: 'Town', value: business.town },
+    business.city && { label: 'City', value: business.city },
+    business.address && { label: 'Address', value: business.address },
+    business.openingHours && { label: 'Opening hours', value: business.openingHours },
+    business.yearsInBusiness && { label: 'Years in business', value: business.yearsInBusiness },
+    business.licenceNumber && { label: 'Licence number', value: business.licenceNumber },
+  ].filter(Boolean)
 
   return (
     <section id="contact" className="relative bg-night py-20 sm:py-28">
       <div className="pointer-events-none absolute left-1/2 top-0 h-px w-2/3 -translate-x-1/2 bg-gradient-to-r from-transparent via-gold/50 to-transparent" />
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <SectionHeading eyebrow="Contact & Social" title="Talk with us" intro="Message us on WhatsApp, find us on Instagram, or open our Maps link." />
+
+        {businessDetails.length > 0 && (
+          <dl className="mx-auto mb-8 grid max-w-5xl gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            {businessDetails.map(({ label, value }) => (
+              <div key={label} className="rounded-2xl border border-gold/15 bg-plum/40 p-4">
+                <dt className="text-xs font-semibold uppercase tracking-wider text-gold">{label}</dt>
+                <dd className="mt-1 break-words text-sm text-mist">{value}</dd>
+              </div>
+            ))}
+          </dl>
+        )}
 
         <div className="mx-auto grid max-w-5xl gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {contacts.map((c, i) => (

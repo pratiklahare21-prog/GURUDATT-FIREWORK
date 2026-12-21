@@ -9,6 +9,13 @@ import logo from '../assets/logo.webp'
 
 export const business = {
   name: 'Gurudatt Fireworks',
+  town: '',
+  city: '',
+  address: '',
+  openingHours: '',
+  yearsInBusiness: '',
+  licenceNumber: '',
+  siteUrl: '',
   brandFirst: 'GURU',
   brandSecond: 'DATT',
   descriptor: 'FIREWORKS',
