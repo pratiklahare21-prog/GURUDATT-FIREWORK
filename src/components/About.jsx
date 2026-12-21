@@ -21,7 +21,18 @@ export default function About() {
         <Reveal className="relative mx-auto w-full max-w-md lg:max-w-none">
           <div className="absolute -inset-3 rounded-[2rem] border border-gold/25" aria-hidden="true" />
           <div className="relative aspect-[4/5] overflow-hidden rounded-t-[12rem] rounded-b-3xl shadow-[0_30px_80px_-20px_rgba(201,162,75,0.28)]">
-            <GrandFinale />
+            {business.photos?.about?.src && business.photos.about.alt && business.photos.about.width > 0 && business.photos.about.height > 0 ? (
+              <img
+                src={business.photos.about.src}
+                alt={business.photos.about.alt || ''}
+                width={business.photos.about.width}
+                height={business.photos.about.height}
+                loading="lazy"
+                className="h-full w-full object-cover"
+              />
+            ) : (
+              <GrandFinale />
+            )}
             <div className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-night/70 to-transparent" />
           </div>
           <img

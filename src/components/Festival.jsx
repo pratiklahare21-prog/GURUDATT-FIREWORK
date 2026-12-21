@@ -2,6 +2,7 @@ import Reveal from './Reveal'
 import SectionHeading from './SectionHeading'
 import { DiyaScene, HeartScene, LanternScene, SparklerScene } from './Illustrations'
 import VideoHighlights from './VideoHighlights'
+import PhotoGallery from './PhotoGallery'
 
 const moments = [
   { Scene: DiyaScene, title: 'Festival Nights', text: 'Diyas, good company and a little time to look up together.' },
@@ -39,6 +40,7 @@ export default function Festival() {
           ))}
         </div>
         <VideoHighlights />
+        <PhotoGallery />
       </div>
     </section>
   )

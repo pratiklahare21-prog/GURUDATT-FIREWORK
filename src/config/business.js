@@ -53,6 +53,13 @@ export const business = {
     ],
   },
 
+  // Optional public photo paths. Add real files under public/photos and provide
+  // their dimensions and descriptive alt text before they appear on the site.
+  photos: {
+    about: null,
+    gallery: [],
+  },
+
   instagram: {
     handle: 'gurudatt_wholesale_fataka',
     url: 'https://www.instagram.com/gurudatt_wholesale_fataka',
