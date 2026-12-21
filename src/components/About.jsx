@@ -11,6 +11,8 @@ const pillars = [
 ]
 
 export default function About() {
+  const team = (business.team || []).filter((person) => person.name && person.role)
+
   return (
     <section id="about" className="relative bg-night py-20 sm:py-28">
       <div className="pointer-events-none absolute left-1/2 top-0 h-px w-2/3 -translate-x-1/2 bg-gradient-to-r from-transparent via-gold/50 to-transparent" />
@@ -43,6 +45,37 @@ export default function About() {
               Have a question? Message us on WhatsApp. We'll talk it through with you and keep safety in mind.
             </p>
           </Reveal>
+
+          {team.length > 0 && (
+            <section className="mt-8" aria-labelledby="team-title">
+              <h3 id="team-title" className="font-display text-2xl font-bold text-mist">Meet the owners</h3>
+              <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+                {team.map((person) => (
+                  <li key={person.name} className="flex items-center gap-4 rounded-2xl border border-gold/15 bg-plum/40 p-4">
+                    {person.photo ? (
+                      <img
+                        src={person.photo}
+                        alt={person.photoAlt || `Photo of ${person.name}`}
+                        width="64"
+                        height="64"
+                        loading="lazy"
+                        className="h-16 w-16 shrink-0 rounded-full object-cover ring-1 ring-gold/40"
+                      />
+                    ) : (
+                      <span aria-hidden="true" className="grid h-16 w-16 shrink-0 place-items-center rounded-full bg-gold/12 font-display text-xl font-bold text-gold ring-1 ring-gold/30">
+                        {person.name.split(/\s+/).map((part) => part[0]).slice(0, 2).join('')}
+                      </span>
+                    )}
+                    <div>
+                      <p className="font-semibold text-mist">{person.name}</p>
+                      <p className="text-sm text-mist/80">{person.role}</p>
+                      {person.note && <p className="mt-1 text-sm leading-relaxed text-mist/80">{person.note}</p>}
+                    </div>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
 
           <ul className="mt-10 grid gap-4 sm:grid-cols-3 lg:grid-cols-1 xl:grid-cols-3">
             {pillars.map(({ icon: Icon, title, text }, i) => (
