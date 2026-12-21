@@ -60,6 +60,9 @@ export const business = {
     gallery: [],
   },
 
+  // Add only real customer quotes. Attribution is optional; do not add sample text.
+  testimonials: [],
+
   instagram: {
     handle: 'gurudatt_wholesale_fataka',
     url: 'https://www.instagram.com/gurudatt_wholesale_fataka',
