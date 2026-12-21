@@ -29,14 +29,29 @@ export const business = {
 
   /**
    * People to contact. Each number opens WhatsApp when tapped.
-   * A contact with an empty `phone` is hidden automatically,
-   * so add Siddhesh's number below and he will appear.
+   * A contact with an empty `phone` is hidden automatically.
    * Use digits only, WITHOUT +91 (a mobile number has 10 digits).
    */
   contacts: [
-    { name: 'Sunny Bhadange', role: 'Owner', phone: '838085936' },
-    { name: 'Siddhesh Dhatrak', role: '', phone: '' },
+    { name: 'Sunny Bhadange', role: 'Owner', phone: '8380815936' },
+    { name: 'Siddhesh Dhatrak', role: 'Owner', phone: '9922663778' },
   ],
+
+  // People and videos supplied by the business for the upcoming content update.
+  team: [
+    { name: 'Sunny Bhadange', role: 'Owner' },
+    { name: 'Siddhesh Dhatrak', role: 'Owner' },
+  ],
+
+  videos: {
+    sellingCrowd: '/videos/selling-crowd-this-year.mp4',
+    eventWork: [
+      '/videos/event-fireworks-01.mp4',
+      '/videos/event-fireworks-02.mp4',
+      '/videos/event-fireworks-03.mp4',
+      '/videos/event-fireworks-04.mp4',
+    ],
+  },
 
   instagram: {
     handle: 'gurudatt_wholesale_fataka',
