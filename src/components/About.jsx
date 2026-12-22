@@ -11,7 +11,7 @@ const pillars = [
 ]
 
 export default function About() {
-  const team = (business.team || []).filter((person) => person.name && person.role)
+  const team = (business.team || []).filter((person) => person.name?.trim())
 
   return (
     <section id="about" className="relative bg-night py-20 sm:py-28">
@@ -79,7 +79,7 @@ export default function About() {
                     )}
                     <div>
                       <p className="font-semibold text-mist">{person.name}</p>
-                      <p className="text-sm text-mist/80">{person.role}</p>
+                      {person.role?.trim() && <p className="text-sm text-mist/80">{person.role}</p>}
                       {person.note && <p className="mt-1 text-sm leading-relaxed text-mist/80">{person.note}</p>}
                     </div>
                   </li>

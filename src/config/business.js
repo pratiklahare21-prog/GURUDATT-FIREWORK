@@ -46,8 +46,8 @@ export const business = {
 
   // People and videos supplied by the business for the upcoming content update.
   team: [
-    { name: 'Sunny Bhadange', role: 'Owner' },
-    { name: 'Siddhesh Dhatrak', role: 'Owner' },
+    { name: 'Sunny Bhadange', role: 'Owner', photo: '', photoAlt: '', note: '' },
+    { name: 'Siddhesh Dhatrak', role: '', photo: '', photoAlt: '', note: '' },
   ],
 
   videos: {
