@@ -47,19 +47,19 @@ export default function About() {
 
         {/* Text */}
         <div>
-          <SectionHeading center={false} eyebrow="About Us" title={<>Where every celebration <span className="text-gold-gradient">begins to glow</span></>} />
+          <SectionHeading center={false} eyebrow="About us" title={<>Here for the moments <span className="text-gold-gradient">you celebrate</span></>} />
           <Reveal delay={100}>
             <p className="text-base leading-relaxed text-mist/80 sm:text-lg">
-              We're {business.name}. We love the moment everyone looks up and shares the same smile.
+              We’re {business.name}. We’re glad to be part of the moments you share with family and friends.
             </p>
             <p className="mt-4 text-base leading-relaxed text-mist/80 sm:text-lg">
-              Have a question? Message us on WhatsApp. We'll talk it through with you and keep safety in mind.
+              Have a question? Send us a message. We’ll talk it through with you and keep safety in mind.
             </p>
           </Reveal>
 
           {team.length > 0 && (
             <section className="mt-8" aria-labelledby="team-title">
-              <h3 id="team-title" className="font-display text-2xl font-bold text-mist">Meet the owners</h3>
+              <h3 id="team-title" className="font-display text-2xl font-bold text-mist">Meet the family and team</h3>
               <ul className="mt-4 grid gap-3 sm:grid-cols-2">
                 {team.map((person) => (
                   <li key={person.name} className="flex items-center gap-4 rounded-2xl border border-gold/15 bg-plum/40 p-4">

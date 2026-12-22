@@ -5,10 +5,10 @@ import VideoHighlights from './VideoHighlights'
 import PhotoGallery from './PhotoGallery'
 
 const moments = [
-  { Scene: DiyaScene, title: 'Festival Nights', text: 'Diyas, good company and a little time to look up together.' },
-  { Scene: HeartScene, title: 'Weddings & Joy', text: 'A moment to share with the people who came to celebrate with you.' },
-  { Scene: LanternScene, title: 'Family Evenings', text: 'Time together, a few stories and a festive evening at home.' },
-  { Scene: SparklerScene, title: 'Little Sparkles', text: 'If children are watching, have an adult handle sparklers and keep everyone back.' },
+  { Scene: DiyaScene, title: 'Festival nights', text: 'Light the diyas, gather everyone close and enjoy the evening together.' },
+  { Scene: HeartScene, title: 'Weddings', text: 'Make room for a bright moment with the people you love.' },
+  { Scene: LanternScene, title: 'Family evenings', text: 'Spend time together, share a few stories and enjoy the night.' },
+  { Scene: SparklerScene, title: 'A little sparkle', text: 'Keep children at a safe distance and have an adult handle sparklers.' },
 ]
 
 export default function Festival() {
@@ -20,8 +20,8 @@ export default function Festival() {
         <SectionHeading
           light
           eyebrow="Celebrations"
-          title="Make time to celebrate"
-          intro="Every celebration looks different. Here are a few moments people share."
+          title="Make room for a celebration"
+          intro="Every gathering is different. These are a few ways people spend the evening together."
         />
 
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">

@@ -44,7 +44,7 @@ export default function Contact() {
     <section id="contact" className="relative bg-night py-20 sm:py-28">
       <div className="pointer-events-none absolute left-1/2 top-0 h-px w-2/3 -translate-x-1/2 bg-gradient-to-r from-transparent via-gold/50 to-transparent" />
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
-        <SectionHeading eyebrow="Contact & Social" title="Talk with us" intro="Message us on WhatsApp, find us on Instagram, or open our Maps link." />
+        <SectionHeading eyebrow="Contact & social" title="We’re here to talk" intro="Have a question? Message us on WhatsApp, find us on Instagram, or get directions on the map." />
 
         {businessDetails.length > 0 && (
           <dl className="mx-auto mb-8 grid max-w-5xl gap-3 sm:grid-cols-2 lg:grid-cols-3">

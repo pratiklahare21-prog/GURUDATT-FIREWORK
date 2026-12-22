@@ -81,7 +81,7 @@ export default function Hero() {
         </div>
 
         <p className="anim-rise mt-8 text-[11px] font-semibold uppercase tracking-[0.22em] text-gold sm:text-sm sm:tracking-[0.4em]" style={{ animationDelay: '0.3s' }}>
-          Festival nights. Family moments.
+          A little colour for the moments you share.
         </p>
 
         <h1 className="anim-rise mt-3 font-display font-bold leading-[0.95]" style={{ animationDelay: '0.45s' }}>
@@ -93,7 +93,7 @@ export default function Hero() {
         </h1>
 
         <p className="anim-rise mt-7 max-w-xl text-balance text-base leading-relaxed text-mist/85 sm:text-lg" style={{ animationDelay: '0.6s' }}>
-          Tell us what you're celebrating. We'll talk with you about making it a special evening.
+          Tell us what you have in mind. We’d be glad to talk it through with you.
         </p>
 
         <div className="anim-rise mt-9 flex w-full flex-col items-stretch gap-3 sm:w-auto sm:flex-row" style={{ animationDelay: '0.75s' }}>
@@ -103,7 +103,7 @@ export default function Hero() {
             </a>
           )}
           <a href={business.map.url} target="_blank" rel="noopener noreferrer" className="btn btn-ghost">
-            <MapPin size={20} /> Find Us on Map
+            <MapPin size={20} /> Find us on the map
           </a>
         </div>
       </div>

@@ -51,7 +51,7 @@ export default function Footer() {
 
       <div className="mx-auto mt-10 max-w-7xl border-t border-gold/10 px-5 pt-6 text-center text-xs text-mist/50 sm:px-8">
         <p>© {business.copyrightYear} {business.name}. All rights reserved.</p>
-        <p className="mt-1">Please celebrate safely and follow local rules.</p>
+        <p className="mt-1">From our family to yours, take care and celebrate safely.</p>
       </div>
     </footer>
   )
