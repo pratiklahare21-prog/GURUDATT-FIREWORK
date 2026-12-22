@@ -12,6 +12,7 @@ const pillars = [
 
 export default function About() {
   const team = (business.team || []).filter((person) => person.name?.trim())
+  const location = business.town || business.city
 
   return (
     <section id="about" className="relative bg-night py-20 sm:py-28">
@@ -50,7 +51,7 @@ export default function About() {
           <SectionHeading center={false} eyebrow="About us" title={<>Here for the moments <span className="text-gold-gradient">you celebrate</span></>} />
           <Reveal delay={100}>
             <p className="text-base leading-relaxed text-mist/80 sm:text-lg">
-              We’re {business.name}. We’re glad to be part of the moments you share with family and friends.
+              We’re {business.name}{location ? `, here in ${location}` : ''}. We’re glad to be part of the moments you share with family and friends.
             </p>
             <p className="mt-4 text-base leading-relaxed text-mist/80 sm:text-lg">
               Have a question? Send us a message. We’ll talk it through with you and keep safety in mind.

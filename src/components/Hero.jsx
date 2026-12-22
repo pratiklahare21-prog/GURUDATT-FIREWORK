@@ -16,6 +16,7 @@ const stars = Array.from({ length: 46 }, (_, i) => ({
 
 export default function Hero() {
   const primary = activeContacts()[0]
+  const location = business.town || business.city
   const videoRef = useRef(null)
   const [videoOk, setVideoOk] = useState(Boolean(business.heroVideo))
 
@@ -81,7 +82,7 @@ export default function Hero() {
         </div>
 
         <p className="anim-rise mt-8 text-[11px] font-semibold uppercase tracking-[0.22em] text-gold sm:text-sm sm:tracking-[0.4em]" style={{ animationDelay: '0.3s' }}>
-          A little colour for the moments you share.
+          {location ? `Here in ${location}, a little colour for the moments you share.` : 'A little colour for the moments you share.'}
         </p>
 
         <h1 className="anim-rise mt-3 font-display font-bold leading-[0.95]" style={{ animationDelay: '0.45s' }}>
@@ -93,7 +94,9 @@ export default function Hero() {
         </h1>
 
         <p className="anim-rise mt-7 max-w-xl text-balance text-base leading-relaxed text-mist/85 sm:text-lg" style={{ animationDelay: '0.6s' }}>
-          Tell us what you have in mind. We’d be glad to talk it through with you.
+          {location
+            ? `Celebrating here in ${location}? Tell us what you have in mind. We’d be glad to talk it through.`
+            : 'Tell us what you have in mind. We’d be glad to talk it through with you.'}
         </p>
 
         <div className="anim-rise mt-9 flex w-full flex-col items-stretch gap-3 sm:w-auto sm:flex-row" style={{ animationDelay: '0.75s' }}>
