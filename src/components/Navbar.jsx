@@ -3,18 +3,20 @@ import { Menu, X } from 'lucide-react'
 import { business } from '../config/business'
 import { activeContacts, whatsappLink } from '../lib/links'
 import { WhatsAppIcon } from './Icons'
+import { useLanguage } from '../config/LanguageContext'
 
 const links = [
-  { href: '#home', label: 'Home' },
-  { href: '#about', label: 'About' },
-  { href: '#festival', label: 'Celebrate' },
-  { href: '#safety', label: 'Safety' },
-  { href: '#contact', label: 'Contact' },
+  { href: '#home', key: 'home' },
+  { href: '#about', key: 'aboutNav' },
+  { href: '#festival', key: 'celebrateNav' },
+  { href: '#safety', key: 'safetyNav' },
+  { href: '#contact', key: 'contactNav' },
 ]
 
 export default function Navbar() {
   const [open, setOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
+  const { language, options, setLanguage, t } = useLanguage()
   const primary = activeContacts()[0]
 
   useEffect(() => {
@@ -53,13 +55,22 @@ export default function Navbar() {
           {links.map((l) => (
             <li key={l.href}>
               <a href={l.href} className="relative py-2 text-sm font-medium tracking-wide text-mist/85 transition-colors hover:text-gold after:absolute after:inset-x-0 after:-bottom-0.5 after:h-px after:origin-left after:scale-x-0 after:bg-gold after:transition-transform hover:after:scale-x-100">
-                {l.label}
+                {t(l.key)}
               </a>
             </li>
           ))}
         </ul>
 
         <div className="flex items-center gap-2">
+          <label className="sr-only" htmlFor="language-select">{t('language')}</label>
+          <select
+            id="language-select"
+            value={language}
+            onChange={(event) => setLanguage(event.target.value)}
+            className="min-h-12 rounded-full border border-gold/25 bg-night/80 px-3 text-sm text-mist focus-visible:outline"
+          >
+            {options.map(({ code, label }) => <option key={code} value={code}>{label}</option>)}
+          </select>
           {primary && (
             <a href={whatsappLink(primary)} target="_blank" rel="noopener noreferrer" className="btn btn-gold hidden md:inline-flex !min-h-10 !py-2 !px-4 text-sm">
               <WhatsAppIcon size={16} /> WhatsApp
@@ -91,7 +102,7 @@ export default function Navbar() {
                 onClick={() => setOpen(false)}
                 className="flex min-h-14 items-center border-b border-gold/10 font-display text-2xl font-bold text-mist active:text-gold"
               >
-                {l.label}
+                {t(l.key)}
               </a>
             </li>
           ))}

@@ -8,9 +8,11 @@ import Contact from './components/Contact'
 import Footer from './components/Footer'
 import FloatingWhatsApp from './components/FloatingWhatsApp'
 import Seo from './components/Seo'
+import { LanguageProvider } from './config/LanguageContext'
 
 export default function App() {
   return (
+    <LanguageProvider>
     <>
       <Seo />
       <a href="#about" className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-[60] focus:rounded-lg focus:bg-gold focus:px-4 focus:py-2 focus:text-plum">
@@ -28,5 +30,6 @@ export default function App() {
       <Footer />
       <FloatingWhatsApp />
     </>
+    </LanguageProvider>
   )
 }
