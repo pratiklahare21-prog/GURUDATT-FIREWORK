@@ -42,6 +42,8 @@ export default function Safety() {
               <Scale size={26} aria-hidden="true" />
               <h3 className="font-display text-2xl font-bold">Know &amp; follow the law</h3>
             </div>
+            {/* BUSINESS OWNER: verify the local-law, permitted-day/time/place, restrictions,
+                and location statements below against current local rules and licence requirements before publishing. */}
             <ul className="mt-4 space-y-2.5 text-sm leading-relaxed text-mist/80 sm:text-base">
               <li>Follow all local laws and orders from your city or district administration.</li>
               <li>Use fireworks only on permitted days, at permitted times and in permitted places.</li>
