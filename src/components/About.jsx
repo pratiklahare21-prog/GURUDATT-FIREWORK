@@ -3,6 +3,7 @@ import { business } from '../config/business'
 import Reveal from './Reveal'
 import SectionHeading from './SectionHeading'
 import { GrandFinale } from './Illustrations'
+import { useLanguage } from '../config/LanguageContext'
 
 const pillars = [
   { icon: Sparkles, title: 'Made for celebrations', text: 'Festivals, weddings, family nights. The moments you remember.' },
@@ -13,6 +14,7 @@ const pillars = [
 export default function About() {
   const team = (business.team || []).filter((person) => person.name?.trim())
   const location = business.town || business.city
+  const { t } = useLanguage()
 
   return (
     <section id="about" className="relative bg-night py-20 sm:py-28">
@@ -48,19 +50,19 @@ export default function About() {
 
         {/* Text */}
         <div>
-          <SectionHeading center={false} eyebrow="About us" title={<>Here for the moments <span className="text-gold-gradient">you celebrate</span></>} />
+          <SectionHeading center={false} eyebrow={t('aboutEyebrow')} title={t('aboutTitle')} />
           <Reveal delay={100}>
             <p className="text-base leading-relaxed text-mist/80 sm:text-lg">
-              We’re {business.name}{location ? `, here in ${location}` : ''}. We’re glad to be part of the moments you share with family and friends.
+              {t('aboutFirst')} {business.name}{location ? `, ${location}` : ''}. {t('aboutSecond')}
             </p>
             <p className="mt-4 text-base leading-relaxed text-mist/80 sm:text-lg">
-              Have a question? Send us a message. We’ll talk it through with you and keep safety in mind.
+              {t('aboutQuestion')}
             </p>
           </Reveal>
 
           {team.length > 0 && (
             <section className="mt-8" aria-labelledby="team-title">
-              <h3 id="team-title" className="font-display text-2xl font-bold text-mist">Meet the family and team</h3>
+              <h3 id="team-title" className="font-display text-2xl font-bold text-mist">{t('teamTitle')}</h3>
               <ul className="mt-4 grid gap-3 sm:grid-cols-2">
                 {team.map((person) => (
                   <li key={person.name} className="flex items-center gap-4 rounded-2xl border border-gold/15 bg-plum/40 p-4">

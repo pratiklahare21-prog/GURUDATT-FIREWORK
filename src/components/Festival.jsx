@@ -3,15 +3,17 @@ import SectionHeading from './SectionHeading'
 import { DiyaScene, HeartScene, LanternScene, SparklerScene } from './Illustrations'
 import VideoHighlights from './VideoHighlights'
 import PhotoGallery from './PhotoGallery'
+import { useLanguage } from '../config/LanguageContext'
 
 const moments = [
-  { Scene: DiyaScene, title: 'Festival nights', text: 'Light the diyas, gather everyone close and enjoy the evening together.' },
-  { Scene: HeartScene, title: 'Weddings', text: 'Make room for a bright moment with the people you love.' },
-  { Scene: LanternScene, title: 'Family evenings', text: 'Spend time together, share a few stories and enjoy the night.' },
-  { Scene: SparklerScene, title: 'A little sparkle', text: 'Keep children at a safe distance and have an adult handle sparklers.' },
+  { Scene: DiyaScene, title: 'festival1Title', text: 'festival1Text' },
+  { Scene: HeartScene, title: 'festival2Title', text: 'festival2Text' },
+  { Scene: LanternScene, title: 'festival3Title', text: 'festival3Text' },
+  { Scene: SparklerScene, title: 'festival4Title', text: 'festival4Text' },
 ]
 
 export default function Festival() {
+  const { t } = useLanguage()
   return (
     <section id="festival" className="relative overflow-hidden bg-mist py-20 sm:py-28">
       <div className="pointer-events-none absolute -left-24 -top-24 h-72 w-72 rounded-full bg-gold/20 blur-3xl" aria-hidden="true" />
@@ -19,9 +21,9 @@ export default function Festival() {
       <div className="relative mx-auto max-w-7xl px-5 sm:px-8">
         <SectionHeading
           light
-          eyebrow="Celebrations"
-          title="Make room for a celebration"
-          intro="Every gathering is different. These are a few ways people spend the evening together."
+          eyebrow={t('celebrationsEyebrow')}
+          title={t('celebrationsTitle')}
+          intro={t('celebrationsIntro')}
         />
 
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
@@ -33,8 +35,8 @@ export default function Festival() {
                 </div>
               </div>
               <div className="p-6">
-                <h3 className="font-display text-2xl font-bold text-gold">{title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-mist/75">{text}</p>
+                <h3 className="font-display text-2xl font-bold text-gold">{t(title)}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-mist/75">{t(text)}</p>
               </div>
             </Reveal>
           ))}

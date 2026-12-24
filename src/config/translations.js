@@ -13,6 +13,8 @@ export const translations = {
     contactTitle: 'We’re here to talk', contactIntro: 'Have a question? Message us on WhatsApp, find us on Instagram, or get directions on the map.',
     footerLine: 'From our family to yours, take care and celebrate safely.',
     messageWhatsApp: 'Message us on WhatsApp', map: 'Find us on the map', followInstagram: 'Follow on Instagram', directions: 'Get directions',
+    mapAction: 'Find us on the map', heroLocationEyebrow: 'Here in {location}, a little colour for the moments you share.',
+    heroLocationIntro: 'Celebrating here in {location}? Tell us what you have in mind. We’d be glad to talk it through.',
     town: 'Town', city: 'City', address: 'Address', hours: 'Opening hours', years: 'Years in business', licence: 'Licence number',
   },
   hi: {
@@ -29,6 +31,8 @@ export const translations = {
     contactTitle: 'हमसे बात करें', contactIntro: 'सवाल है? WhatsApp पर संदेश भेजें, Instagram पर देखें या नक्शे पर रास्ता पाएँ।',
     footerLine: 'हमारे परिवार की ओर से आपके परिवार को: ध्यान रखें और सुरक्षित जश्न मनाएँ।',
     messageWhatsApp: 'WhatsApp पर संदेश भेजें', map: 'नक्शे पर देखें', followInstagram: 'Instagram पर देखें', directions: 'रास्ता पाएँ',
+    mapAction: 'नक्शे पर देखें', heroLocationEyebrow: '{location} में, आपके साथ बिताए पलों के लिए थोड़े रंग।',
+    heroLocationIntro: '{location} में जश्न मना रहे हैं? हमें बताइए। हम खुशी से बात करेंगे।',
     town: 'कस्बा', city: 'शहर', address: 'पता', hours: 'खुलने का समय', years: 'व्यवसाय के वर्ष', licence: 'लाइसेंस नंबर',
   },
   mr: {
@@ -45,6 +49,8 @@ export const translations = {
     contactTitle: 'आमच्याशी बोला', contactIntro: 'काही प्रश्न आहे? WhatsApp वर संदेश पाठवा, Instagram वर भेट द्या किंवा नकाशावर मार्ग पाहा.',
     footerLine: 'आमच्या कुटुंबाकडून तुमच्या कुटुंबाला: काळजी घ्या आणि सुरक्षितपणे सण साजरे करा.',
     messageWhatsApp: 'WhatsApp वर संदेश पाठवा', map: 'नकाशावर पाहा', followInstagram: 'Instagram वर भेट द्या', directions: 'मार्ग पाहा',
+    mapAction: 'नकाशावर पाहा', heroLocationEyebrow: '{location} येथे, तुमच्या एकत्र घालवलेल्या क्षणांसाठी थोडे रंग.',
+    heroLocationIntro: '{location} येथे उत्सव साजरा करत आहात? आम्हाला सांगा. आम्ही आनंदाने बोलू.',
     town: 'गाव', city: 'शहर', address: 'पत्ता', hours: 'उघडण्याची वेळ', years: 'व्यवसायातील वर्षे', licence: 'परवाना क्रमांक',
   },
 }
