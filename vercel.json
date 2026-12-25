@@ -1,8 +1,5 @@
 {
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
-  "devCommand": "npm run dev",
-  "env": {
-    "npm_config_legacy_peer_deps": "@true"
-  }
+  "devCommand": "npm run dev"
 }
