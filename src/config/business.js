@@ -41,7 +41,7 @@ export const business = {
    */
   contacts: [
     { name: 'Sunny Bhadange', role: 'Owner', phone: '8380815936' },
-    { name: 'Siddhesh Dhatrak', role: 'Owner', phone: '9922663778' },
+    { name: 'Siddhesh Dhatrak', role: '', phone: '' },
   ],
 
   // People and videos supplied by the business for the upcoming content update.
@@ -51,12 +51,12 @@ export const business = {
   ],
 
   videos: {
-    sellingCrowd: '/videos/selling-crowd-this-year.mp4',
+    sellingCrowd: './videos/selling-crowd-this-year.mp4',
     eventWork: [
-      '/videos/event-fireworks-01.mp4',
-      '/videos/event-fireworks-02.mp4',
-      '/videos/event-fireworks-03.mp4',
-      '/videos/event-fireworks-04.mp4',
+      './videos/event-fireworks-01.mp4',
+      './videos/event-fireworks-02.mp4',
+      './videos/event-fireworks-03.mp4',
+      './videos/event-fireworks-04.mp4',
     ],
   },
 

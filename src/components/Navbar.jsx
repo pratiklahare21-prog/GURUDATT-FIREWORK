@@ -79,7 +79,7 @@ export default function Navbar() {
           <button
             type="button"
             className="md:hidden grid h-12 w-12 place-items-center rounded-full text-gold"
-            aria-label={open ? 'Close menu' : 'Open menu'}
+            aria-label={open ? t('closeMenu') : t('openMenu')}
             aria-expanded={open}
             aria-controls="mobile-menu"
             onClick={() => setOpen((o) => !o)}
@@ -109,7 +109,7 @@ export default function Navbar() {
           {primary && (
             <li className="pt-5">
               <a href={whatsappLink(primary)} tabIndex={open ? 0 : -1} target="_blank" rel="noopener noreferrer" className="btn btn-gold w-full">
-                <WhatsAppIcon size={18} /> Chat on WhatsApp
+                <WhatsAppIcon size={18} /> {t('whatsAppChat')}
               </a>
             </li>
           )}

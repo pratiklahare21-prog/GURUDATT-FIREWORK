@@ -2,9 +2,11 @@ import { MapPin } from 'lucide-react'
 import { business } from '../config/business'
 import { activeContacts, whatsappLink, displayPhone } from '../lib/links'
 import { InstagramIcon, WhatsAppIcon } from './Icons'
+import { useLanguage } from '../config/LanguageContext'
 
 export default function Footer() {
   const contacts = activeContacts()
+  const { t } = useLanguage()
   return (
     <footer className="border-t border-gold/20 bg-[#050507] pb-8 pt-14">
       <div className="mx-auto grid max-w-7xl gap-10 px-5 sm:px-8 md:grid-cols-3">
@@ -19,7 +21,7 @@ export default function Footer() {
         </div>
 
         <div>
-          <h3 className="text-xs font-semibold uppercase tracking-[0.3em] text-gold">Contact</h3>
+          <h3 className="text-xs font-semibold uppercase tracking-[0.3em] text-gold">{t('contactLabel')}</h3>
           <ul className="mt-4 space-y-3 text-sm">
             {contacts.map((c) => (
               <li key={c.name}>
@@ -33,7 +35,7 @@ export default function Footer() {
         </div>
 
         <div>
-          <h3 className="text-xs font-semibold uppercase tracking-[0.3em] text-gold">Follow &amp; Find Us</h3>
+          <h3 className="text-xs font-semibold uppercase tracking-[0.3em] text-gold">{t('followFind')}</h3>
           <ul className="mt-4 space-y-3 text-sm">
             <li>
               <a href={business.instagram.url} target="_blank" rel="noopener noreferrer" className="flex min-h-11 items-center gap-2.5 break-all text-mist/80 transition-colors hover:text-gold">
@@ -42,7 +44,7 @@ export default function Footer() {
             </li>
             <li>
               <a href={business.map.url} target="_blank" rel="noopener noreferrer" className="flex min-h-11 items-center gap-2.5 text-mist/80 transition-colors hover:text-gold">
-                <MapPin size={18} className="shrink-0 text-gold" /> Open in Google Maps
+                <MapPin size={18} className="shrink-0 text-gold" /> {t('mapSubtitle')}
               </a>
             </li>
           </ul>
@@ -51,7 +53,7 @@ export default function Footer() {
 
       <div className="mx-auto mt-10 max-w-7xl border-t border-gold/10 px-5 pt-6 text-center text-xs text-mist/50 sm:px-8">
         <p>© {business.copyrightYear} {business.name}. All rights reserved.</p>
-        <p className="mt-1">From our family to yours, take care and celebrate safely.</p>
+        <p className="mt-1">{t('footerLine')}</p>
       </div>
     </footer>
   )

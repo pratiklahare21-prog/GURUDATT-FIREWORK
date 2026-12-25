@@ -4,6 +4,7 @@ import { activeContacts, whatsappLink, displayPhone } from '../lib/links'
 import Reveal from './Reveal'
 import SectionHeading from './SectionHeading'
 import { WhatsAppIcon, InstagramIcon } from './Icons'
+import { useLanguage } from '../config/LanguageContext'
 
 function Card({ href, icon, title, subtitle, cta, accent, delay, label }) {
   return (
@@ -31,20 +32,21 @@ function Card({ href, icon, title, subtitle, cta, accent, delay, label }) {
 
 export default function Contact() {
   const contacts = activeContacts()
+  const { t } = useLanguage()
   const businessDetails = [
-    business.town && { label: 'Town', value: business.town },
-    business.city && { label: 'City', value: business.city },
-    business.address && { label: 'Address', value: business.address },
-    business.openingHours && { label: 'Opening hours', value: business.openingHours },
-    business.yearsInBusiness && { label: 'Years in business', value: business.yearsInBusiness },
-    business.licenceNumber && { label: 'Licence number', value: business.licenceNumber },
+    business.town && { label: t('town'), value: business.town },
+    business.city && { label: t('city'), value: business.city },
+    business.address && { label: t('address'), value: business.address },
+    business.openingHours && { label: t('hours'), value: business.openingHours },
+    business.yearsInBusiness && { label: t('years'), value: business.yearsInBusiness },
+    business.licenceNumber && { label: t('licence'), value: business.licenceNumber },
   ].filter(Boolean)
 
   return (
     <section id="contact" className="relative bg-night py-20 sm:py-28">
       <div className="pointer-events-none absolute left-1/2 top-0 h-px w-2/3 -translate-x-1/2 bg-gradient-to-r from-transparent via-gold/50 to-transparent" />
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
-        <SectionHeading eyebrow="Contact & social" title="We’re here to talk" intro="Have a question? Message us on WhatsApp, find us on Instagram, or get directions on the map." />
+        <SectionHeading eyebrow={t('contactEyebrow')} title={t('contactTitle')} intro={t('contactIntro')} />
 
         {businessDetails.length > 0 && (
           <dl className="mx-auto mb-8 grid max-w-5xl gap-3 sm:grid-cols-2 lg:grid-cols-3">
@@ -66,7 +68,7 @@ export default function Contact() {
               accent="bg-gold/12 ring-1 ring-gold/40"
               title={c.name}
               subtitle={[c.role, displayPhone(c)].filter(Boolean).join(' · ')}
-              cta="Message on WhatsApp"
+              cta={t('messageWhatsApp')}
               label={`Chat with ${c.name} on WhatsApp`}
               delay={i * 90}
             />
@@ -75,9 +77,9 @@ export default function Contact() {
             href={business.instagram.url}
             icon={<InstagramIcon size={28} className="text-coral" />}
             accent="bg-coral/12 ring-1 ring-coral/30"
-            title="Instagram"
+              title={t('instagram')}
             subtitle={`@${business.instagram.handle}`}
-            cta="Follow on Instagram"
+            cta={t('followInstagram')}
             label="Open our Instagram profile"
             delay={contacts.length * 90}
           />
@@ -85,9 +87,9 @@ export default function Contact() {
             href={business.map.url}
             icon={<MapPin size={28} className="text-gold" />}
             accent="bg-gold/12 ring-1 ring-gold/30"
-            title="Visit Us"
-            subtitle="Open our location in Google Maps"
-            cta="Get Directions"
+            title={t('visitUs')}
+            subtitle={t('mapSubtitle')}
+            cta={t('directions')}
             label="Open our location in Google Maps"
             delay={(contacts.length + 1) * 90}
           />

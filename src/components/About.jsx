@@ -2,13 +2,13 @@ import { Sparkles, ShieldCheck, MessageCircleHeart } from 'lucide-react'
 import { business } from '../config/business'
 import Reveal from './Reveal'
 import SectionHeading from './SectionHeading'
-import { GrandFinale } from './Illustrations'
 import { useLanguage } from '../config/LanguageContext'
+import InlineVideo from './InlineVideo'
 
 const pillars = [
-  { icon: Sparkles, title: 'Made for celebrations', text: 'Festivals, weddings, family nights. The moments you remember.' },
-  { icon: ShieldCheck, title: 'Safety, always', text: 'A good night ends with everyone safe and smiling.' },
-  { icon: MessageCircleHeart, title: 'Just a message away', text: 'Say hello on WhatsApp and talk to us directly.' },
+  { icon: Sparkles, title: 'pillar1Title', text: 'pillar1Text' },
+  { icon: ShieldCheck, title: 'pillar2Title', text: 'pillar2Text' },
+  { icon: MessageCircleHeart, title: 'pillar3Title', text: 'pillar3Text' },
 ]
 
 export default function About() {
@@ -34,7 +34,16 @@ export default function About() {
                 className="h-full w-full object-cover"
               />
             ) : (
-              <GrandFinale />
+              <div className="grid h-full grid-cols-2 gap-1.5 bg-night p-1.5">
+                {business.videos.eventWork.slice(0, 4).map((src, index) => (
+                  <InlineVideo
+                    key={src}
+                    src={src}
+                    title={`${t('eventVideo')} ${index + 1}`}
+                    className="h-full min-h-0 w-full rounded-xl bg-night object-cover"
+                  />
+                ))}
+              </div>
             )}
             <div className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-night/70 to-transparent" />
           </div>
@@ -95,8 +104,8 @@ export default function About() {
             {pillars.map(({ icon: Icon, title, text }, i) => (
               <Reveal as="li" key={title} delay={150 + i * 100} className="rounded-2xl border border-gold/15 bg-plum/40 p-5 transition-all duration-300 hover:-translate-y-1 hover:border-gold/45 hover:bg-plum/70">
                 <Icon className="text-gold" size={26} aria-hidden="true" />
-                <h3 className="mt-3 font-display text-xl font-bold text-mist">{title}</h3>
-                <p className="mt-1 text-sm leading-relaxed text-mist/65">{text}</p>
+                <h3 className="mt-3 font-display text-xl font-bold text-mist">{t(title)}</h3>
+                <p className="mt-1 text-sm leading-relaxed text-mist/65">{t(text)}</p>
               </Reveal>
             ))}
           </ul>

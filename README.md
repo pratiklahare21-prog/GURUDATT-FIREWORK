@@ -1,29 +1,36 @@
-# Gurudatt Fireworks Website
+# Gurudatt Fireworks
 
-React + Vite + Tailwind CSS + Lucide icons.
-
-## Change business details
-Edit **`src/config/business.js`** only (phone numbers, Instagram, Maps link, name, text).
-- A contact with an empty `phone` is hidden automatically. Add Siddhesh Dhatrak's 10-digit number there.
-- Numbers are written without +91. Every number opens WhatsApp.
-
-## Hero background video
-Save your video as **`public/hero.mp4`** (optional poster image: `public/hero-poster.jpg`).
-Keep it short (5-10 s loop), under about 8 MB, no sound needed. If the file is missing the site
-shows the animated fireworks sky instead. File names are set in `src/config/business.js`.
-
-## Colours
-Black & champagne theme, defined in `src/index.css` under `@theme`:
-night `#0B0B0F`, panel `#17171D`, champagne gold `#C9A24B`, ivory `#F4EFE6`. Change them there to re-theme.
+React, Vite, Tailwind CSS v4 and Lucide icons. Business content and contact details are configured in `src/config/business.js`.
 
 ## Run locally
-```
+
+```sh
 npm install
 npm run dev
 ```
 
+Create a production build with `npm run build`; Vite writes the deployable site to `dist/`. Preview that build locally with `npm run preview`.
+
+## Business details
+
+Edit `src/config/business.js` to update the brand, location, hours, contact numbers, social links, photos and videos. Leave unconfirmed fields empty. WhatsApp contacts display only when they contain a valid 10-digit Indian mobile number or a 12-digit number starting with `91`.
+
+The optional `siteUrl` must be the final HTTPS domain. Until it is set, canonical and absolute social preview image URLs are omitted. Add only verified details and real customer quotes.
+
+## Videos and photos
+
+Event videos are in `public/videos/`; the festival cards use event 4 for festival nights, event 3 for weddings, event 2 for family evenings and event 1 for the sparkler card. The selling crowd video appears between the hero and About section. Clips use the Gurudatt logo as their poster and play muted while visible, unless reduced motion is enabled.
+
+To replace videos, update the matching paths in `src/config/business.js` and `src/components/Festival.jsx`. Keep mobile file sizes low and provide web-optimized MP4 files. Add photos under `public/photos/` and supply their path, dimensions and descriptive alt text in the photo config before they render.
+
+## Language
+
+The navbar selector supports English, Hindi and Marathi. Translation strings are in `src/config/translations.js`; the selected language is saved in local storage.
+
+## Theme
+
+Brand colors and font tokens are defined in `src/index.css` under `@theme`.
+
 ## Deploy
-Run `npm run build`, then upload the **`dist`** folder.
-- **Netlify:** drag-and-drop `dist` at app.netlify.com/drop (or connect the repo: build `npm run build`, publish `dist`).
-- **Vercel:** import the repo, framework "Vite", defaults work.
-- **GitHub Pages / any web host:** upload the contents of `dist` (paths are relative, so sub-folders work).
+
+Deploy the contents of `dist/` to a static host. Configure the final HTTPS domain in `siteUrl` before publishing canonical and social preview metadata. Verify the WhatsApp, Instagram, Maps and emergency links after deployment.

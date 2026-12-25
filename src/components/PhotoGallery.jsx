@@ -1,16 +1,18 @@
 import { business } from '../config/business'
+import { useLanguage } from '../config/LanguageContext'
 
 const photos = (business.photos?.gallery || [])
   .filter((photo) => photo.src && photo.alt && photo.width > 0 && photo.height > 0)
   .slice(0, 8)
 
 export default function PhotoGallery() {
+  const { t } = useLanguage()
   if (photos.length < 4) return null
 
   return (
     <section className="mt-16" aria-labelledby="photo-gallery-title">
       <h2 id="photo-gallery-title" className="mb-7 text-center font-display text-3xl font-bold text-plum sm:text-4xl">
-        A few moments
+        {t('galleryTitle')}
       </h2>
       <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {photos.map((photo) => (
